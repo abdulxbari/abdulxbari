@@ -1,7 +1,8 @@
 # Hi, I'm Abdul Bari
 
-Cyber security professional in the United Kingdom. I work across red teaming, threat hunting,
-threat intelligence, application security and SOC operations.
+**CEO and CISO | Cyber security professional**
+
+I work across red teaming, threat hunting, threat intelligence, application security and SOC operations.
 
 - **Working on:** satellite communication security
 - **Researching:** securing communications in a post-quantum world
@@ -18,9 +19,11 @@ threat intelligence, application security and SOC operations.
 
 ## Activity
 
-![Abdul Bari's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdulxbari&show_icons=true&theme=dracula)
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulxbari/abdulxbari/output/snake-dark.svg">
   <img alt="Animation of my contribution graph" src="https://raw.githubusercontent.com/abdulxbari/abdulxbari/output/snake.svg">
 </picture>
+
+## Connect
+
+[X: @abdulxbari](https://x.com/abdulxbari)
